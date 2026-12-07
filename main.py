@@ -11,6 +11,7 @@ ENTRY = "March 14, 2032: pi finally repeats itself, mathematicians declare the u
 def check_entry():
     assert 1 <= len(ENTRY) <= 200
     assert ENTRY.strip()
+    assert ENTRY == ENTRY.strip()
     assert "\n" not in ENTRY
 
 def main():
